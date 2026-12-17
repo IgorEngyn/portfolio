@@ -4,3 +4,9 @@
 .case-period{margin:0 0 1.5rem;padding:.85rem 1rem}.case-period .case-period-heading{font-size:clamp(1.05rem,2vw,1.22rem);margin:0 0 .28rem;color:#125b54}.case-period p{margin:0;line-height:1.55}.case-work+ul{padding-left:1.35rem}.case-work+ul li+li{margin-top:.45rem}
 
 .case-kpis .kpi-primary,article .grid .kpi-primary{font-size:clamp(1.05rem,3vw,1.52rem);font-weight:770;color:#076a5f}.kpi-comparison{font-variant-numeric:tabular-nums;line-height:1.35}
+
+/* Primary contact in the compact case template */
+.case-compact p > a.button{display:inline-flex;align-items:center;min-height:44px;max-width:100%;margin:.2rem .3rem .2rem 0;padding:.6rem 1rem;border-radius:.4rem;background:#076a5f;color:#fff;text-decoration:none;font-weight:680;line-height:1.35;white-space:normal;overflow-wrap:anywhere;vertical-align:middle}
+.case-compact p > a.button:hover{background:#05544b;color:#fff}
+.case-compact p > a.button:focus-visible{outline:2px solid #045248;outline-offset:3px}
+
