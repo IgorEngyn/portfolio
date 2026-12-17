@@ -9,12 +9,3 @@
 .case-compact p > a.button{display:inline-flex;align-items:center;min-height:44px;max-width:100%;margin:.2rem .3rem .2rem 0;padding:.6rem 1rem;border-radius:.4rem;background:#076a5f;color:#fff;text-decoration:none;font-weight:680;line-height:1.35;white-space:normal;overflow-wrap:anywhere;vertical-align:middle}
 .case-compact p > a.button:hover{background:#05544b;color:#fff}
 .case-compact p > a.button:focus-visible{outline:2px solid #045248;outline-offset:3px}
-
-
-/* Keep the long, consistently styled Total Seal KPI headlines readable on narrow displays. */
-html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) .case-kpis{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
-html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) .case-kpis>li{min-width:0;overflow-wrap:anywhere}
-
-@media(max-width:600px){html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) #section-05+.overflow table{min-width:0;width:100%;table-layout:fixed}html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) #section-05+.overflow :is(th,td){overflow-wrap:anywhere}html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) #section-05+.overflow :is(th,td):first-child{width:40%}}
-
-@media(max-width:600px){html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) :is(#section-03+.case-kpis+h3+.overflow,.case-rankings .overflow) table{min-width:0;width:100%;table-layout:fixed;font-size:.81rem}html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) :is(#section-03+.case-kpis+h3+.overflow,.case-rankings .overflow) :is(th,td){padding:.36rem .24rem;overflow-wrap:anywhere;white-space:normal}html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) :is(#section-03+.case-kpis+h3+.overflow,.case-rankings .overflow) th:nth-child(1){width:27%}html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) :is(#section-03+.case-kpis+h3+.overflow,.case-rankings .overflow) th:nth-child(2){width:24%}html:has(link[rel=canonical][href*="/total-seal-windows-seo/"]) :is(#section-03+.case-kpis+h3+.overflow,.case-rankings .overflow) th:nth-child(3){width:22%}}
